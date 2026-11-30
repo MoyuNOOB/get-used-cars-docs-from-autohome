@@ -1,0 +1,4 @@
+interface:
+  display_name: "汽车之家车源采集与报价"
+  short_description: "按车型筛选车源、审核照片与覆盖车牌，生成独立报价及详细技术参数表"
+  default_prompt: "使用 $che168-vehicle-quotes，从已打开的汽车之家页面按已确认规则采集指定车型并制作报价资料。"
